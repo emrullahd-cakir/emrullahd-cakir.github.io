@@ -4,13 +4,13 @@
 - section: Eğitim
   entries:
     - title: Johns Hopkins Üniversitesi
-      org: Fizik, Matematik, Uygulamalı Matematik ve İstatistik Lisansı
-      dates: 2028 (beklenen)
+      org: "Lisans: Fizik, Matematik, Uygulamalı Matematik ve İstatistik"
+      dates: 2028 (tahmini)
       bullets:
-        - "Yan dal: Tiyatro Sanatları ve Çalışmaları"
-        - "Lisansüstü dersler: Kuantum Alan Teorisi, Emily Riehl ile Kategori Teorisi"
+        - "Yan dal: Tiyatro Sanatları ve Araştırmaları"
+        - "Lisansüstü dersler: Kuantum Alan Teorisi, Kategori Teorisi (Emily Riehl)"
 
-- section: Başarılar
+- section: Ödüller ve Burslar
   entries:
     - title: Rise Bursiyeri
       bullets:
@@ -22,51 +22,51 @@
       org: NASA Goddard Uzay Uçuş Merkezi ve Johns Hopkins Üniversitesi
       dates: Ağustos 2026-günümüz
       bullets:
-        - Tam Chandra Kaynak Kataloğu (CSC) dâhil büyük X-ışını veri kümelerinin otomatik işlenmesi için XAssist analiz hattını Python 2’den Python 3’e taşıyarak modernize ettim.
-        - CSC kaynaklarını HECATE galaksileriyle eşleştiren ve aday ultraparlak X-ışını kaynaklarını belirleyen Python iş akışları geliştirdim.
+        - Chandra Kaynak Kataloğunun (CSC) tamamı dâhil büyük X-ışını veri kümelerinin otomatik olarak işlenebilmesi için XAssist analiz hattını Python 2’den Python 3’e taşıyıp güncelledim.
+        - CSC kaynaklarını HECATE galaksileriyle çapraz eşleştiren ve ultraparlak X-ışını kaynağı adaylarını belirleyen Python iş akışları geliştirdim.
     - title: Araştırma Asistanı
       org: CMS Deneyi, CERN
       dates: Mayıs 2025-günümüz
       bullets:
-        - Çarpışma verilerinde anomali tespiti için otomatik kodlayıcı (autoencoder) ve normalleştirici akış (normalizing flow) eğitimlerini kurup yürüttüm.
-        - Seçimleri ve jet enerji düzeltmesi varyasyonlarını uygulayan, projenin doğrulama testlerinde kullanılan bağımsız bir TIMBER betiği yazdım.
-        - HDF5 birleştirme kodu geliştirdim ve artımlı yazma ile örneklemedeki bellek darboğazını giderdim.
-        - 2DAlphabet konteynerine katkıda bulunup CVMFS üzerinde yayımladım ve araştırmacılar için kullanımını belgeledim.
-    - title: DEHB için Terapötik Araç Araştırması
+        - Çarpışma verilerinde anomali tespiti için otomatik kodlayıcı (autoencoder) ve normalleştirici akış (normalizing flow) modelleri için eğitim süreçlerini kurdum ve yürüttüm.
+        - Olay seçimlerini ve jet enerjisi düzeltme varyasyonlarını uygulayan, projenin doğrulama testlerinde kullanılan bağımsız bir TIMBER betiği yazdım.
+        - HDF5 dosyalarını birleştiren bir kod geliştirdim ve örnekleme sırasındaki bellek darboğazını artımlı yazmayla giderdim.
+        - 2DAlphabet konteynerinin geliştirilmesine katkıda bulundum, konteyneri CVMFS üzerinde yayımladım ve araştırmacılar için kullanım kılavuzunu hazırladım.
+    - title: DEHB’ye Yönelik Terapötik Araç Araştırması
       dates: Eylül 2021-Ağustos 2025
       bullets:
-        - Psikiyatrist Dr. Nuran Gözpınar danışmanlığında, DEHB’li çocuklar için bilişsel davranışçı terapiye dayalı bir rol yapma oyunu tasarladım.
+        - Psikiyatrist Dr. Nuran Gözpınar’ın danışmanlığında DEHB’li çocuklar için bilişsel davranışçı terapiye dayalı bir rol yapma oyunu tasarladım.
         - Araştırmayı 2023 Avrupa Davranışçı ve Bilişsel Terapiler Derneği (EABCT) Kongresinde sundum.
 
-- section: Profesyonel Deneyim
+- section: İş Deneyimi
   entries:
     - title: Ürün Stajyeri
       org: Faradai
       dates: Haziran 2022-Ağustos 2022
       bullets:
-        - Kurucu ortak Utku Simitli’nin danışmanlığında kurumsal karbon denkleştirme üzerine yazılar yazdım ve çevresel eylem konusunda şirket içi bilgi bankasına içerik hazırladım.
+        - Kurucu ortak Utku Simitli’nin gözetiminde kurumsal karbon denkleştirme üzerine yazılar kaleme aldım ve şirket içi bilgi tabanı için çevre eylemi konulu içerikler hazırladım.
         - Karbon Saydamlık Projesinin (CDP) küçük ve orta ölçekli işletmelere yönelik raporlama çerçevesini inceledim.
 
-- section: Liderlik ve Topluluk
+- section: Liderlik ve Topluluk Çalışmaları
   entries:
     - title: Proje Sorumlusu
       org: Johns Hopkins Veri Bilimi Kulübü
       dates: Ağustos 2026-günümüz
       bullets:
-        - Üyelerin yürüttüğü projeleri denetliyor ve demo günlerini koordine ediyorum.
-        - Kulübü ortak proje çalışması, akran geri bildirimi ve ağ kurma için bir Socratica düğümü olarak yapılandırıyorum.
+        - Üyelerin yürüttüğü projeleri yönetiyor ve demo günlerini düzenliyorum.
+        - Kulübü birlikte proje geliştirme, akran geri bildirimi ve ağ oluşturma için bir Socratica düğümü hâline getiriyorum.
     - title: Sosyal Etkinlik Sorumlusu
       org: Society of Physics Students, Johns Hopkins Şubesi
       dates: Mayıs 2025-Mayıs 2026
       bullets:
-        - 15’ten fazla etkinliğin Instagram ve kampüs tanıtımını yürüttüm ve özgün tanıtım çizimleri hazırladım.
-        - Geleneksel Bahar Balosu’nu ve son sınıflara veda etkinliğini mekân, ikram ve eğlence organizasyonunu koordine ederek düzenledim.
+        - 15’ten fazla etkinliğin Instagram ve kampüs içi tanıtımını yürüttüm, bu etkinlikler için özgün tanıtım görselleri çizdim.
+        - Mekân, ikram ve eğlence ayarlamalarını yöneterek her yıl yapılan bahar balosunu ve son sınıflar için veda etkinliğini düzenledim.
     - title: Eş Lider
       org: Minik Orman Projesi, Beşiktaş, İstanbul
       dates: Ocak 2022-Haziran 2024
       bullets:
-        - 16 öğrenciden oluşan ekibe eş liderlik ederek Miyawaki yöntemiyle yerli türlerden oluşan, kendi kendini sürdürebilen bir kentsel orman araştırıp diktik.
-        - Projeyi İstanbul Büyükşehir Belediye Başkanına sunduk ve Çevresel Amaçlara Üstün Katkı dalında Derin Uras Ödülü’nü aldık.
+        - 16 öğrenciden oluşan ekibe eş liderlik ettim. Ekipçe Miyawaki yöntemini araştırıp yerli türlerden oluşan, kendi kendini sürdürebilen bir kent ormanı diktik.
+        - Projeyi İstanbul Büyükşehir Belediye Başkanına sunduk ve Çevreye Üstün Katkı dalında Derin Uras Ödülü’nü aldık.
 
 - section: Öğretim Deneyimi
   entries:
@@ -74,8 +74,8 @@
       org: Kadir Has Üniversitesi
       dates: Temmuz 2023
       bullets:
-        - 15 öğrenciye mekanik dersi verdim, 350’den fazla ödev değerlendirdim ve ofis saatleri düzenledim.
-        - Öğretimde Mükemmellik dalında Üstün Başarı Ödülü aldım.
+        - 15 öğrenciye mekanik dersi verdim, 350’den fazla ödevi notlandırdım ve ofis saatleri düzenledim.
+        - Öğretimde Mükemmellik dalında Üstün Başarı Ödülü’nü aldım.
 
 - section: Tiyatro
   id: theatre
@@ -85,29 +85,29 @@
       dates: "2026"
       photos:
         - file: witness-i-show-john-the-steward.jpg
-          caption: "*That’s All We Get* oyununda John the Steward, Witness Theatre I-Show (2026)"
+          caption: "*That’s All We Get* oyununda John the Steward rolünde, Witness Theatre I-Show (2026)"
     - title: Big Bud Dean ve Hipster Dork
       org: Barnstormers, *Heathers*
       dates: "2025"
       photos:
         - file: heathers-hipster-dork.jpg
-          caption: "*Heathers* oyununda Hipster Dork, Barnstormers (2025)"
+          caption: "*Heathers* oyununda Hipster Dork rolünde, Barnstormers (2025)"
     - title: The Porter
       org: JHU Shakespeare Theatre Company, *Macbeth*
       dates: "2025"
       photos:
         - file: macbeth-porter-2.jpg
-          caption: "*Macbeth* oyununda The Porter, JHU Shakespeare Theatre Company (2025)"
+          caption: "*Macbeth* oyununda The Porter rolünde, JHU Shakespeare Theatre Company (2025)"
         - file: macbeth-porter.jpg
-          caption: "*Macbeth* oyununda The Porter, JHU Shakespeare Theatre Company (2025)"
+          caption: "*Macbeth* oyununda The Porter rolünde, JHU Shakespeare Theatre Company (2025)"
     - title: R ve Mosquito
       org: JHU Theatre, *Passage*
       dates: "2024"
       photos:
         - file: passage-mosquito.jpg
-          caption: "*Passage* oyununda Mosquito, JHU Theatre (2024)"
+          caption: "*Passage* oyununda Mosquito rolünde, JHU Theatre (2024)"
         - file: passage-cast.jpg
-          caption: "*Passage* oyuncu kadrosuyla, JHU Theatre (2024)"
+          caption: "*Passage* oyuncu kadrosuyla birlikte, JHU Theatre (2024)"
     - title: Slasher
       org: Barnstormers FOAs, *Kill Me, Please!*
       dates: "2024"
